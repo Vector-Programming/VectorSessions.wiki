@@ -6,4 +6,4 @@ To answer questions go into the `QuestionSets` folder. The questions will be fou
 3. Commit changes to local branch
 4. Create a pull request
 
-#### Contact the admins personally if any case of any discrepancy.
+#### Contact the admins personally in any case of any discrepancy.
