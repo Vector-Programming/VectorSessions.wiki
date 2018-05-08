@@ -9,12 +9,10 @@ To answer questions go into the `QuestionSets` folder. The questions will be fou
 ## Exact command based directions:
 1. cd into your forked repo
 2. `git pull upstream master` {update your forked repository}
-{Make your changes}
-3. `git status` {optional}
-4. `git add .` {changed untracked file to tracked file}
-5. `git commit` {add commit message}
-6. `git push` {upload your changes to your forked repo}
-7. On the website: 
-	7a. Open new pull request. {to ask for it to be merged}
+3. Do your stuff {create/modify/delete files}
+3. `git add .` {stage the changes to be committed}
+4. `git commit -m"<commit_message>"` {commit the new changes to your local repo}
+5. `git push` {upload your changes to your forked repo}
+6. Open new pull request on Github {to get it reviewed and merged}
 
 #### Contact the admins personally in any case of any discrepancy.
