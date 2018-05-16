@@ -45,7 +45,7 @@ _Make sure you read up on those topics separately._
 13. What are the four steps for model training and prediction in scikit-learn?
 14. How can I apply this pattern to other machine learning models?   
 ### Notes: https://goo.gl/Qj5nMW
-### Session Recording: Coming Soon sit tight! 
+### Session Recording: https://drive.google.com/drive/folders/1GC8htnvkabmtdvH9txMDV7-Q8fowmAxr 
 
 
 ***
