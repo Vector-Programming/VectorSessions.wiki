@@ -13,7 +13,7 @@
 2. Multidimensional Arrays. 
 3. Iteration through arrays with For loops. 
 4. Multidimensional Array Construction.   
-### Notes: https://goo.gl/VpzguW
+#### Notes: https://goo.gl/VpzguW
 _Question 4 Explained: https://drive.google.com/open?id=1uPv0mH_ccUMpcBFY72LTW2WEg0T2Lc4W_
 
 ***
@@ -25,8 +25,8 @@ _Make sure you read up on those topics separately._
 4. Example of creating a class based on a Video Game character. 
 5. Method Creation 
 6. PyGame example to visualize a ball class. 
-### Notes: https://goo.gl/c7KdLy
-### Session Recording: https://drive.google.com/open?id=1sjZCuvIfzOqCgN_akkh3cIt66BpiARVn
+#### Notes: https://goo.gl/c7KdLy
+#### Session Recording: https://drive.google.com/open?id=1sjZCuvIfzOqCgN_akkh3cIt66BpiARVn
 
 ***
 # Session 4: Intro to Machine Learning
@@ -44,8 +44,8 @@ _Make sure you read up on those topics separately._
 12. What is the K-nearest neighbors classification model?
 13. What are the four steps for model training and prediction in scikit-learn?
 14. How can I apply this pattern to other machine learning models?   
-### Notes: https://goo.gl/Qj5nMW
-### Session Recording: https://drive.google.com/drive/folders/1GC8htnvkabmtdvH9txMDV7-Q8fowmAxr 
+#### Notes: https://goo.gl/Qj5nMW
+#### Session Recording: https://drive.google.com/drive/folders/1GC8htnvkabmtdvH9txMDV7-Q8fowmAxr 
 
 
 ***
@@ -60,4 +60,4 @@ _Make sure you read up on those topics separately._
 7. How to do Binary Search? How to sort? 
 8. Insertion sort coded in Python.   
 _Read up more on time complexity_
-### Session Recording: https://drive.google.com/open?id=1JjWlavbPB-opoz2NNBG2SynUSkJSIUw1
+#### Session Recording: https://drive.google.com/open?id=1JjWlavbPB-opoz2NNBG2SynUSkJSIUw1
