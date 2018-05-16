@@ -58,6 +58,6 @@ _Make sure you read up on those topics separately._
 5. How to solve the basic searching problem? 
 6. Binary Search
 7. How to do Binary Search? How to sort? 
-8. Insertion sort coded in Python. 
-__Read up more on time complexity_
+8. Insertion sort coded in Python.   
+_Read up more on time complexity_
 ### Session Recording: https://drive.google.com/open?id=1JjWlavbPB-opoz2NNBG2SynUSkJSIUw1
